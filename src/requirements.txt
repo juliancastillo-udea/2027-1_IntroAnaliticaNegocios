@@ -1,0 +1,36 @@
+# Introducción a la Analítica de Negocios 2027-1
+# Universidad de Antioquia · Ingeniería Industrial
+#
+# Instalación local:   pip install -r requirements.txt
+# En Google Colab:     !pip install -r requirements.txt
+# (Colab ya trae casi todo; lo que falta es sobre todo Dash).
+# Se fijan versiones mínimas, no exactas, para evitar conflictos con Colab.
+# sqlite3 viene incluido en Python y no se instala.
+
+# --- Base: manejo de datos (Módulos 2 y 3) ---
+numpy>=1.24
+pandas>=2.0
+
+# --- Módulo 2: lectura de archivos y adquisición de datos ---
+openpyxl>=3.1              # Leer y escribir archivos de Excel con pandas
+requests>=2.31             # Consumo de APIs y descarga de archivos
+beautifulsoup4>=4.12       # Web scraping
+lxml>=4.9                  # Parser HTML/XML (también lo usa pandas.read_html)
+html5lib>=1.1              # Parser HTML alternativo para pandas.read_html
+python-dotenv>=1.0         # Guardar claves de API fuera del código (.env)
+sqlalchemy>=2.0            # Conexión de pandas con PostgreSQL, SQL Server y otras bases
+
+# --- Módulo 3: preprocesamiento ---
+scipy>=1.10                # Estadística para detección de datos atípicos
+scikit-learn>=1.3          # Escalamiento, normalización, codificación y pipelines
+
+# --- Módulo 4: visualización y tableros ---
+matplotlib>=3.7
+seaborn>=0.13
+plotly>=5.18
+dash>=2.14
+dash-bootstrap-components>=1.5   # Layouts con Bootstrap en Dash
+gunicorn>=21.2                   # Servidor para desplegar el tablero en la web
+
+# --- Entorno local (no se necesita en Colab) ---
+jupyterlab>=4.0
