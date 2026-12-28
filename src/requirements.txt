@@ -1,6 +1,8 @@
 # Introducción a la Analítica de Negocios 2027-1
 # Universidad de Antioquia · Ingeniería Industrial
-#
+# Docentes: Yony Fernando Ceballos & Julian Andres Castillo
+# Recomendación, Realizar una instalación limpia de Python usando el siguiente video:
+# --> https://www.youtube.com/watch?v=gIh2jFCrWyg
 # Instalación local:   pip install -r requirements.txt
 # En Google Colab:     !pip install -r requirements.txt
 # (Colab ya trae casi todo; lo que falta es sobre todo Dash).
